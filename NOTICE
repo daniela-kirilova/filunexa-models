@@ -1,0 +1,22 @@
+Filunexa model pack siglip2-b32-256-h32, version 1
+
+This pack contains a modified version of SigLIP 2 Base (patch32, 256), a model by Google,
+published at https://huggingface.co/google/siglip2-base-patch32-256 under the
+Apache License, Version 2.0 (revision 94dffa8cb1179de3e03f091dbc3917e5d5a9ae84).
+
+Paper: Tschannen et al., "SigLIP 2: Multilingual Vision-Language Encoders with Improved
+Semantic Understanding, Localization, and Dense Features", 2025, arXiv:2502.14786.
+
+vision_model_w8.onnx is the 8-bit ONNX conversion published at
+https://huggingface.co/wilwil2468/siglip2-base-patch32-256-ONNX-w8 under the
+Apache License, Version 2.0 (revision 02ef4fc5ddd9b8c76b4bcb1bb7679cd678dff5cd). It is unchanged.
+
+text_model_h32.onnx was derived from the ONNX export of the same model published at
+https://huggingface.co/onnx-community/siglip2-base-patch32-256-ONNX
+(revision 7efccb86b5b6601bfe9e14326e1c11b40b68d44c), whose text weights are identical to
+Google's checkpoint. That repository states no separate licence; it presents itself as
+google/siglip2-base-patch32-256 converted to ONNX. All 198 of its text weights were checked to be
+byte-identical to Google's Apache-2.0 weights before quantisation. It was modified: its weights
+were quantised to 4 bits. See MODIFICATIONS.md.
+
+tokenizer.json is Google's tokenizer file from the same checkpoint, unchanged.

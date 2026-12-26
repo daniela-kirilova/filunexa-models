@@ -1,0 +1,46 @@
+{
+  "pack": "siglip2-b32-256-h32",
+  "version": 1,
+  "release": "siglip2-b32-256-h32-v1",
+  "license": "Apache-2.0",
+  "model": {
+    "name": "SigLIP 2 Base patch32-256",
+    "source": "https://huggingface.co/google/siglip2-base-patch32-256",
+    "revision": "94dffa8cb1179de3e03f091dbc3917e5d5a9ae84",
+    "embeddingSize": 768,
+    "imageSize": 256,
+    "textLength": 64,
+    "padTokenId": 0,
+    "eosTokenId": 1
+  },
+  "files": [
+    {
+      "name": "vision_model_w8.onnx",
+      "role": "image",
+      "bytes": 115653096,
+      "sha256": "6d9e3228af10715d04e970b1e184a36e6c1cf6bd4962c2c1189dedf6dddffd0a",
+      "modified": false,
+      "source": "https://huggingface.co/wilwil2468/siglip2-base-patch32-256-ONNX-w8",
+      "sourceRevision": "02ef4fc5ddd9b8c76b4bcb1bb7679cd678dff5cd"
+    },
+    {
+      "name": "text_model_h32.onnx",
+      "role": "text",
+      "bytes": 185510252,
+      "sha256": "0fd6fbccb4dc8c1984555c6cad93b24b7884e89fee244989248bc08e5a1a69c3",
+      "modified": true,
+      "source": "https://huggingface.co/onnx-community/siglip2-base-patch32-256-ONNX",
+      "sourceRevision": "7efccb86b5b6601bfe9e14326e1c11b40b68d44c"
+    },
+    {
+      "name": "tokenizer.json",
+      "role": "tokenizer",
+      "bytes": 34363039,
+      "sha256": "cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322",
+      "modified": false,
+      "source": "https://huggingface.co/google/siglip2-base-patch32-256",
+      "sourceRevision": "94dffa8cb1179de3e03f091dbc3917e5d5a9ae84"
+    }
+  ],
+  "totalBytes": 335526387
+}

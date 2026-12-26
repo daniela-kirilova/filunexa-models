@@ -1,0 +1,4 @@
+*.onnx
+tokenizer.json
+*.safetensors
+work/
